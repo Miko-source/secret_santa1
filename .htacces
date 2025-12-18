@@ -1,0 +1,6 @@
+RewriteEngine On
+
+RequestHeader set X-Forwarded-Proto "https"
+
+RewriteRule ^$ http://localhost:3001/ [P,L]
+RewriteRule ^(.*)$ http://localhost:3001/$1 [P,L]

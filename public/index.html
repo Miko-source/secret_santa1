@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Secret Santa</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>🎄 Secret Santa losování</h1>
+
+    <section id="step1">
+      <h2>Kdo losuje?</h2>
+      <select id="drawerSelect"></select>
+      <button id="continueBtn">Pokračovat</button>
+    </section>
+
+    <section id="step2" class="hidden">
+      <h2>Losuje: <span id="drawerName"></span></h2>
+      <button id="drawBtn">Losovat </button>
+      <button id="backBtn" class="secondary">Zpět</button>
+    </section>
+
+    <section id="step3" class="hidden">
+      <h2>Výsledek</h2>
+      <div class="result">
+        Jsi sceret santa pro: <strong id="winnerName"></strong>
+      </div>
+      <div class="row">
+        <button id="hideBtn" class="secondary">Skrýt</button>
+  
+      </div>
+    </section>
+
+    <section id="errorBox" class="error hidden"></section>
+  </main>
+  <hr style="margin: 20px 0; opacity: 0.2">
+
+<a href="/kontrola.html">
+  <button class="secondary"> Kontrola </button>
+</a>
+<div id="lastWrapper" class="hidden">
+  <button id="showLastBtn" class="secondary">
+     poslední
+  </button>
+</div>
+
+<div id="lastResult" class="hint"></div>
+
+
+
+  <script src="app.js"></script>
+</body>
+</html>

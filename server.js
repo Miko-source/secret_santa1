@@ -121,7 +121,7 @@ app.post("/api/draw", async (req, res) => {
 
     if (!candidates.length) {
       return res.status(400).json({
-        error: "Už nezbývá nikdo, koho by bylo možné vylosovat."
+        error: "Už na tebe nikdu nezbyl :("
       });
     }
 
@@ -155,13 +155,13 @@ app.post("/api/choose", async (req, res) => {
 
   if (!person) {
     return res.status(404).json({
-      error: "Takové jméno v databázi není."
+      error: "Žádného takového tenistu neznám."
     });
   }
 
   if (person.chosen === 1) {
     return res.status(409).json({
-      error: "Tento člověk už byl potvrzen někým jiným."
+      error: "doufám, že tohle se nestalo, ale toto jméno už bylo zvoleno někým jiným."
     });
   }
 

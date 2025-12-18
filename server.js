@@ -124,6 +124,7 @@ app.post("/api/draw", async (req, res) => {
         error: "Už na tebe nikdu nezbyl :("
       });
     }
+    
 
     const winner = candidates[0];
 
